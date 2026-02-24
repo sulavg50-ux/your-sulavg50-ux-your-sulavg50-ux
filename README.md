@@ -13,3 +13,8 @@
 ![GitHub Activity Graph](https://github-readme-activity-graph.cyclic.app/graph?username=sulavg50-ux)
 ![Python](https://img.shields.io/badge/Python-blue)
 ![Django](https://img.shields.io/badge/Django-green)
+# Hi 👋
+
+![Coding](https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif)
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=yourusername)
