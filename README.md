@@ -1,20 +1,24 @@
-# Hi 👋 I'm Sulav
+# Hi 👋 I'm Learning Developer
 
-🌱 Learning Django  
-💻 Web Developer  
-🚀 Open Source Lover  
+![My GIF](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYm1iM2ZtdWloNzZpODg0YmFoYTM3NmNkcWoxYmhoOTd6MCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/cnhpl4IeYgU7MCBdV2/giphy.gif)
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Welcome+to+my+profile!;I+love+coding!)
+## About Me
+- 🌱 Learning Python
+- 🌐 Learning Django
+- 📊 Learning Data Science
+- 🚀 Building projects to improve skills
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=sulavg50-ux&show_icons=true)
+## Skills (Learning)
+- Python
+- Django
+- Data Science
+- HTML & CSS
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sulavg50-ux)
+## GitHub Stats
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true)
 
-![GitHub Activity Graph](https://github-readme-activity-graph.cyclic.app/graph?username=sulavg50-ux)
-![Python](https://img.shields.io/badge/Python-blue)
-![Django](https://img.shields.io/badge/Django-green)
-# Hi 👋
+## Top Languages
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=your-username)
 
-![Coding](https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif)
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=yourusername)
+## Connect
+- GitHub: https://github.com/your-username
